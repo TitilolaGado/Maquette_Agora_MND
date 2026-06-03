@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agora du MND | Portefeuille des accords numériques</title>
+  
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="brand">
+        <div class="logo_MND">
+            <img src="./Assets/Images/mnd_logo_black-D-LVTamj.png" alt="Logo MND">
+        </div>
+        <div>
+          <h1>Agora du MND</h1>
+          <p>Accords, MoU et partenariats numériques</p>
+        </div>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#dashboard">Tableau de bord</a></li>
+        <li><a href="#acteurs">Acteurs</a></li>
+        <li><a href="#accords">Accords</a></li>
+        <li><a href="#cycle">Cycle</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero" id="vision">
+      <div class="hero-content">
+        <span class="eyebrow">Plateforme institutionnelle de pilotage</span>
+
+        <h2>
+          Transformer les accords numériques en
+          <span>résultats mesurables</span>
+        </h2>
+
+        <p>
+          L’Agora du MND centralise les accords, visualise leur niveau de maturité,
+          clarifie les rôles des parties prenantes et facilite le suivi des actions
+          de relance, d’activation et de capitalisation.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#dashboard" class="btn primary">Voir le portefeuille</a>
+          <a href="#acteurs" class="btn secondary">Explorer l’Agora</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="core-card">
+          <span>Centre de pilotage</span>
+          <strong>MND</strong>
+          <small>Registre • Agora • Cartographie</small>
+        </div>
+
+        <div class="floating-card card-a">MAE</div>
+        <div class="floating-card card-b">MEF</div>
+        <div class="floating-card card-c">ASIN</div>
+        <div class="floating-card card-d">Partenaires</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="dashboard-section" id="dashboard">
+      <div class="section-heading">
+        <span class="eyebrow">Vue consolidée</span>
+        <h2>Tableau de bord décisionnel</h2>
+        <p>
+          Une lecture rapide du portefeuille permet d’identifier les accords à consolider,
+          accélérer, vérifier ou sortir du suivi actif.
+        </p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card total">
+          <span>Total registre</span>
+          <strong id="totalAccords">18</strong>
+          <p>références suivies</p>
+        </article>
+
+        <article class="stat-card success">
+          <span>Structurants</span>
+          <strong>3</strong>
+          <p>16,7 % du portefeuille</p>
+        </article>
+
+        <article class="stat-card warning">
+          <span>Formalisés</span>
+          <strong>4</strong>
+          <p>22,2 % à accélérer</p>
+        </article>
+
+        <article class="stat-card muted">
+          <span>Non applicables</span>
+          <strong>11</strong>
+          <p>61,1 % à exclure ou observer</p>
+        </article>
+      </div>
+
+      <div class="dashboard-layout">
+        <div class="maturity-panel">
+          <h3>Répartition par maturité</h3>
+
+          <div class="progress-item">
+            <div class="progress-item_structuant">
+              <span>Structurant et opérationnel</span>
+              <strong>16,7 %</strong>
+            </div>
+             <div class="progress-bar green-bar">
+            <span style="width:16,7%"></span>
+            </div>
+
+            
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-item_Formalisé">
+              <span>Formalisé mais peu opérationnel</span>
+              <strong>22,2 %</strong>
+            </div>
+            <div class="progress-bar orange-bar">
+              <span style="width:22.2%"></span>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-item_dormant">
+              <span>Dormant ou à réexaminer</span>
+              <strong>0 %</strong>
+            </div>
+            <div class="progress-bar orange-bar">
+              <span style="width:0%"></span>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-item_non_applicable">
+              <span>Non applicable</span>
+              <strong>61,1 %</strong>
+            </div>
+            <div class="progress-bar gray-bar">
+              <span style="width:61.1%"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-panel">
+          <div class="map-header">
+            <h3>Cartographie stratégique</h3>
+            <span>Partenaires par pays</span>
+          </div>
+
+          <div class="world-map">
+            <span class="pin benin" data-country="Bénin"></span>
+            <span class="pin rwanda" data-country="Rwanda"></span>
+            <span class="pin germany" data-country="Allemagne"></span>
+            <span class="pin lux" data-country="Luxembourg"></span>
+            <span class="pin china" data-country="Chine"></span>
+            <span class="pin india" data-country="Inde"></span>
+            <span class="pin estonia" data-country="Estonie"></span>
+            <span class="pin southafrica" data-country="Afrique du Sud"></span>
+          </div>
+
+          <p class="map-note">
+            Visualisation indicative des pays partenaires : Bénin, Rwanda,
+            Allemagne, Luxembourg, Chine, Inde, Estonie et Afrique du Sud.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="actors-section" id="acteurs">
+      <div class="section-heading">
+        <span class="eyebrow">Agora institutionnelle</span>
+        <h2>Acteurs du cycle de vie des accords</h2>
+        <p>
+          L’activation d’un accord repose sur une chaîne de responsabilités :
+          pilotage sectoriel, sécurisation diplomatique, faisabilité financière,
+          expertise technique et mise en œuvre opérationnelle.
+        </p>
+      </div>
+
+      <div class="actors-orbit">
+        <div class="actor-center">
+          <strong>MND</strong>
+          <span>Pilotage du portefeuille</span>
+        </div>
+
+        <button class="actor-chip chip-1" data-role="Sécurisation diplomatique et relation avec les partenaires extérieurs.">MAE</button>
+        <button class="actor-chip chip-2" data-role="Analyse financière, adossement programmatique et mobilisation des ressources.">MEF</button>
+        <button class="actor-chip chip-3" data-role="Expertise technique, infrastructures, plateformes, cybersécurité et mise en œuvre.">ASIN</button>
+        <button class="actor-chip chip-4" data-role="Sécurisation juridique interne, qualification des documents et conformité.">Service juridique</button>
+        <button class="actor-chip chip-5" data-role="Structures bénéficiaires : formulation des besoins, résultats et capitalisation.">SRTB / HAAC / CCIB</button>
+        <button class="actor-chip chip-6" data-role="Partenaires régionaux, panafricains, multilatéraux et bilatéraux.">Partenaires</button>
+      </div>
+
+      <div class="role-output" id="roleOutput">
+        Cliquez sur un acteur pour afficher son rôle dans l’Agora.
+      </div>
+    </section>
+
+    <section class="agreements-section" id="accords">
+      <div class="section-heading">
+        <span class="eyebrow">Registre simplifié</span>
+        <h2>Accords et cadres prioritaires</h2>
+        <p>
+          Filtrez les accords selon leur niveau de maturité et visualisez la décision
+          recommandée.
+        </p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="structurant">Structurants</button>
+        <button class="filter-btn" data-filter="formalise">Formalisés</button>
+        <button class="filter-btn" data-filter="non-applicable">Non applicables</button>
+      </div>
+
+      <div class="agreements-grid" id="agreementsGrid"></div>
+    </section>
+
+    <section class="cycle-section" id="cycle">
+      <div class="section-heading">
+        <span class="eyebrow">Méthode d’activation</span>
+        <h2>Du besoin à la capitalisation</h2>
+        <p>
+          Le circuit recommandé permet de passer d’un accord signé ou envisagé à
+          une action suivie, financée, documentée et évaluée.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="step">
+          <span>01</span>
+          <h3>Besoin</h3>
+          <p>Identifier le problème, la priorité et les résultats attendus.</p>
+        </div>
+
+        <div class="step">
+          <span>02</span>
+          <h3>Cadrage</h3>
+          <p>Analyser la faisabilité technique, financière et institutionnelle.</p>
+        </div>
+
+        <div class="step">
+          <span>03</span>
+          <h3>Formalisation</h3>
+          <p>Stabiliser le cadre, les responsabilités et les documents.</p>
+        </div>
+
+        <div class="step">
+          <span>04</span>
+          <h3>Activation</h3>
+          <p>Produire une feuille de route et lancer les actions prioritaires.</p>
+        </div>
+
+        <div class="step">
+          <span>05</span>
+          <h3>Suivi</h3>
+          <p>Mettre à jour le registre, documenter les résultats et relancer.</p>
+        </div>
+
+        <div class="step">
+          <span>06</span>
+          <h3>Capitalisation</h3>
+          <p>Valoriser les acquis, arbitrer, renouveler ou clôturer.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Agora du MND - Maquette institutionnelle pour le pilotage des accords numériques et médias.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
